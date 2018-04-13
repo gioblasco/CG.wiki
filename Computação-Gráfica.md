@@ -1,9 +1,9 @@
 # Equipe
 Nossa equipe é formada por três alunos:
 
-* Giovanna Blasco Martin (620378)
-* Matheus da Silva Jesus (620025)
-* Mateus Silva Vasconcelos (620580)
+* [Giovanna Blasco Martin](github.com/gioblasco) (620378)
+* [Matheus da Silva Jesus](github.com/matheusjesus) (620025)
+* [Mateus Silva Vasconcelos](github.com/mattvasc) (620580)
 
 A colaboração de cada um podem ser visualizadas na página de [Insights](https://github.com/gioblasco/CG/graphs/contributors). Apesar disso, a contribuição não pode ser fielmente considerada pelo número de linhas commitadas, uma vez que ao adicionarmos arquivos referentes à bibliotecas, este número cresce consideravelmente em relação a outros commits.
 
