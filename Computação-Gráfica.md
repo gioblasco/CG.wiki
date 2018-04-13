@@ -1,8 +1,3 @@
-# Atividades
-Neste repositório estarão reunidos todas as implementações de atividades de Computação Gráfica voltadas para WebGL. Para tais, utilizaremos o auxílio da biblioteca three.js que oferece um framework de linguagem mais dinâmica e de fácil utilização. A documentação da biblioteca pode ser encontrada [aqui](https://threejs.org/).
-
-Nesta wiki reuniremos a descrição de cada atividade, assim como detalhes fundamentais das implementação. Deixaremos todos os projetos públicos e acessíveis à qualquer browser através da disponibilização pelo Git Pages e os links de cada atividade serão disponibilizados, em cada subseção a seguir, assim que estiverem prontos.
-
 # Equipe
 Nossa equipe é formada por três alunos:
 
@@ -11,6 +6,11 @@ Nossa equipe é formada por três alunos:
 * Mateus Silva Vasconcelos (620580)
 
 A colaboração de cada um podem ser visualizadas na página de [Insights](https://github.com/gioblasco/CG/graphs/contributors). Apesar disso, a contribuição não pode ser fielmente considerada pelo número de linhas commitadas, uma vez que ao adicionarmos arquivos referentes à bibliotecas, este número cresce consideravelmente em relação a outros commits.
+
+# Atividades
+Neste repositório estarão reunidos todas as implementações de atividades de Computação Gráfica voltadas para WebGL. Para tais, utilizaremos o auxílio da biblioteca three.js que oferece um framework de linguagem mais dinâmica e de fácil utilização. A documentação da biblioteca pode ser encontrada [aqui](https://threejs.org/).
+
+Nesta wiki reuniremos a descrição de cada atividade, assim como detalhes fundamentais das implementação. Deixaremos todos os projetos públicos e acessíveis à qualquer browser através da disponibilização pelo Git Pages e os links de cada atividade serão disponibilizados, em cada subseção a seguir, assim que estiverem prontos.
 
 ## Atividade 1
 
