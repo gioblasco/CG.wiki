@@ -18,6 +18,6 @@ Visualização de um modelo complexo, contendo um número maior de vértices e f
 O resultado do código-fonte da Atividade 1 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade1/](https://gioblasco.github.io/CG/Atividade1/).
 
 ## Atividade 2
-O desafio dessa atividade foi manipular diretamente dois objetos diferentes através de linguagem pura WebGL, de forma que as matrizes fossem construídas na CPU para envio à GPU. Para o objeto em formato de Diamante utilizamos uma rotação em X e Z, enquanto para o objeto em formato de Casa utilizamos uma rotação em Y, caracterizando transformações diferentes para cada um. Nosso código dessa fase foi (fortemente) baseado em exemplos fornecidas pela plataforma [Learning WebGL](http://learningwebgl.com/blog/).
+O desafio dessa atividade foi manipular diretamente dois objetos diferentes através de linguagem pura WebGL, de forma que as matrizes fossem construídas na CPU para envio à GPU. Ambos os objetos tiveram suas matrizes criadas manualmente pelo grupo. Para o objeto em formato de Diamante utilizamos uma rotação constante em X e Z, enquanto para o objeto em formato de Casa utilizamos uma rotação constante em Y, caracterizando transformações diferentes para cada um. Nosso código dessa fase foi (fortemente) baseado em exemplos fornecidas pela plataforma [Learning WebGL](http://learningwebgl.com/blog/).
 
 O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade2/](https://gioblasco.github.io/CG/Atividade2/).
