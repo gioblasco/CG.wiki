@@ -16,3 +16,8 @@ Nesta wiki reuniremos a descrição de cada atividade, assim como detalhes funda
 Visualização de um modelo complexo, contendo um número maior de vértices e faces, fornecidos por um arquivo (no nosso caso, estamos utilizado .obj). Para a implementação do shader, utilizamos recursos da biblioteca three.js. Com o auxílio da classe OBJLoader, carregamos primeiramente o objeto 3d, em seguida, aplicamos textura. Criamos uma cena e acrescentamos conceitos de iluminação. Além disso, para criar uma rotação de câmera interativa, estamos utilizando a classe OrbitControls.
 
 O resultado do código-fonte da Atividade 1 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade1/](https://gioblasco.github.io/CG/Atividade1/).
+
+## Atividade 2
+O desafio dessa atividade foi manipular diretamente dois objetos diferentes através de linguagem pura WebGL, de forma que as matrizes fossem construídas na CPU para envio à GPU. Para o objeto em formato de Diamante utilizamos uma rotação em X e Z, enquanto para o objeto em formato de Casa utilizamos uma rotação em Y, caracterizando transformações diferentes para cada um. Nosso código dessa fase foi (fortemente) baseado em exemplos fornecidas pela plataforma [Learning WebGL](http://learningwebgl.com/blog/).
+
+O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade2/](https://gioblasco.github.io/CG/Atividade2/).
