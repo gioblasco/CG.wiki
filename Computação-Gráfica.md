@@ -21,3 +21,7 @@ O resultado do código-fonte da Atividade 1 pode ser visualizado aqui: [https://
 O desafio dessa atividade foi manipular diretamente dois objetos diferentes através de linguagem pura WebGL, de forma que as matrizes fossem construídas na CPU para envio à GPU. Ambos os objetos tiveram suas matrizes criadas manualmente pelo grupo. Para o objeto em formato de Diamante utilizamos uma rotação constante em X e Z, enquanto para o objeto em formato de Casa utilizamos uma rotação constante em Y, caracterizando transformações diferentes para cada um. Nosso código dessa fase foi (fortemente) baseado em exemplos/tutoriais fornecidos pela plataforma [Learning WebGL](http://learningwebgl.com/blog/).
 
 O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade2/](https://gioblasco.github.io/CG/Atividade2/).
+
+## Atividade 3
+Para realizar essa atividade contamos novamente com o auxílio da biblioteca threejs, para atender a demanda de possuír 4 objetos texturizados na cena utilizamos o auxílio das primitivas do threejs para nos auxiliar a modelagem do espaço. O movimento curvilíneo escolhido foi o da rotação do sol em relação ao eixo terra, movimento gerado através de uma função explícita de seno e cosseno. 
+{em desenvolvimento...}
