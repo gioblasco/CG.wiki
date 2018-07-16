@@ -25,3 +25,7 @@ O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://
 ## Atividade 3
 Para realizar essa atividade contamos novamente com o auxílio da biblioteca threejs, para atender a demanda de possuír 4 objetos texturizados na cena utilizamos o auxílio das primitivas do threejs para nos auxiliar a modelagem do espaço. O movimento curvilíneo escolhido foi o da rotação do sol em relação ao eixo terra, movimento gerado através de uma função explícita de seno e cosseno. 
 {em desenvolvimento...}
+
+
+
+{More to come...}
