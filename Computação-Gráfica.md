@@ -26,7 +26,7 @@ O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://
 Para realizar essa atividade contamos novamente com o auxílio da biblioteca three.js, para atender a demanda de possuir 4 objetos texturizados na cena utilizamos o auxílio das primitivas do three.js para nos auxiliar a modelagem do espaço. Aqui simulamos um mini modelo Geocêntrico, apenas com o Sol, Mercúrio, a Terra e Marte. O movimento curvilíneo escolhido foi o da rotação do sol em relação ao eixo terra, movimento gerado através de uma função explícita de seno e cosseno. 
 {em desenvolvimento...}
 
-O resultado do código-fonte da Atividade 2 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade3/](https://gioblasco.github.io/CG/Atividade3/).
+O resultado do código-fonte da Atividade 3 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade3/](https://gioblasco.github.io/CG/Atividade3/).
 
 
 
