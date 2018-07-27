@@ -33,7 +33,7 @@ O resultado do código-fonte da Atividade 3 pode ser visualizado aqui: [https://
 ### Desenvolvimento
 ### Manual do jogo
 ### Atendimento de requisitos
-| Requisito | Atividade |
+| Requisito mínimo | Feito |
 | :--- | :--- |
 | Dois objetos carregados de arquivos | |
 | Cinco objetos no total | |
