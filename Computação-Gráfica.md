@@ -28,3 +28,9 @@ Para realizar essa atividade contamos novamente com o auxílio da biblioteca thr
 O resultado do código-fonte da Atividade 3 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade3/](https://gioblasco.github.io/CG/Atividade3/).
 
 ## Projeto Final
+### Tema e objetivos
+### Funcionalidades
+### Desenvolvimento
+### Manual de Uso
+### Atendimento de requisitos
+
