@@ -43,7 +43,7 @@ O jogo foi desenvolvido inteiramente através da biblioteca THREE.js e teve como
 | Uma curva de bézier | **Movimento da abelha é uma Curva de Bézier Cúbica com a alteração da variável t através de um timestamp** |
 | Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel e Abelha |
 | Textura em algum objeto simples | Paredes e Bola |
-| Shader próprio com cálculo de iluminação phong (em shader próprio) | **A iluminação de Phong está aplicado às texturas dos objetos simples** |
+| Shader próprio com cálculo de iluminação phong (em shader próprio) | **A iluminação de Phong está aplicada às texturas dos objetos simples** |
 | Duas posições distintas de câmeras | **Primeira e terceira pessoas que podem ser alternadas** |
 | Alguma interação do usuário (teclado ou mouse) | Interações feitas por teclado para se movimentar e para iniciar o jogo |
 | Um objeto articulado (uso movimento relativo) | **As pernas do Urso se movimentam enquanto ele anda** |
