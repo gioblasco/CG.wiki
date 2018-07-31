@@ -28,23 +28,28 @@ Para realizar essa atividade contamos novamente com o auxílio da biblioteca thr
 O resultado do código-fonte da Atividade 3 pode ser visualizado aqui: [https://gioblasco.github.io/CG/Atividade3/](https://gioblasco.github.io/CG/Atividade3/).
 
 ## Projeto Final
-### Tema e objetivos
-### Funcionalidades
+### Tema, objetivos e funcionalidades
+O tema escolhido para o nosso projeto foi um labirinto onde o personagem principal é o Ursinho Pooh. O objetivo do jogo é encontrar os elementos perdidos por Pooh no labirinto para que assim, o jogo possa terminar. Os elementos são: o Leitão, o Tigrão, uma bola e um pote de mel. É necessário encostar nos objetos para que eles possam ser "encontrados". 
 ### Desenvolvimento
 ### Manual do jogo
 ### Atendimento de requisitos
 | Requisito mínimo | Feito |
 | :--- | :--- |
-| Dois objetos carregados de arquivos | |
-| Cinco objetos no total | |
-| Dois movimentos distintos | |
+| Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel e Abelha |
+| Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel, Abelha e Paredes |
+| Dois movimentos distintos | Diversos movimentos manuais feitos através do teclado |
 | Uma curva de bézier | |
-| Textura em algum modelo obj | |
-| Textura em algum objeto simples | |
+| Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel e Abelha |
+| Textura em algum objeto simples | Paredes e Bola |
 | Shader próprio com cálculo de iluminação phong (em shader próprio) | |
-| Duas posições distintas de câmeras | |
-| Alguma iteração do usuário (teclado ou mouse) | |
+| Duas posições distintas de câmeras | Primeira e terceira pessoas que podem ser alternadas |
+| Alguma interação do usuário (teclado ou mouse) | Interações feitas por teclado para se movimentar e para iniciar o jogo |
 | Um objeto articulado (uso movimento relativo) | |
 
 ### Funcionalidades Extras
+* Detecção de colisão: Paredes e objetos. Foi feito um tratamento de forma com que as paredes do labirinto não fossem atravessáveis e além disso, quando há uma intersecção do Pooh com os demais objetos, eles são removidos de cena.
+* Possível implementação futura: O jogo foi implementado para apenas uma fase, porém, poderia apresentar fases com labirintos mais complexos e mais objetos em cena para o personagem encontrar. Além disso, seria interessante um timing para cada rodada.
+
+
+O resultado do código-fonte do Projeto Final pode ser visualizado aqui: [https://gioblasco.github.io/CG/Projeto_Final/](https://gioblasco.github.io/CG/Projeto_Final/).
 
