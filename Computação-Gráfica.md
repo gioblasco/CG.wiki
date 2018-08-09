@@ -37,14 +37,14 @@ O jogo foi desenvolvido inteiramente através da biblioteca THREE.js e teve como
 ### Atendimento de requisitos
 | Requisito mínimo | Feito |
 | :--- | :--- |
-| Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel e Abelha |
-| Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel, Abelha e Paredes |
+| Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel |
+| Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel e Paredes |
 | Dois movimentos distintos | Diversos movimentos manuais feitos através do teclado |
 | Uma curva de bézier | **Movimento da abelha é uma Curva de Bézier Cúbica com a alteração da variável t através de um timestamp** |
-| Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel e Abelha |
+| Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel |
 | Textura em algum objeto simples | Paredes e Bola |
-| Shader próprio com cálculo de iluminação phong (em shader próprio) | **A iluminação de Phong está aplicada às texturas dos objetos simples** |
-| Duas posições distintas de câmeras | **Primeira e terceira pessoas que podem ser alternadas** |
+| Shader próprio com cálculo de iluminação phong (em shader próprio) | A iluminação de Phong está aplicada às texturas dos objetos simples |
+| Duas posições distintas de câmeras | Primeira e terceira pessoas que podem ser alternadas através da tecla F |
 | Alguma interação do usuário (teclado ou mouse) | Interações feitas por teclado para se movimentar e para iniciar o jogo |
 | Um objeto articulado (uso movimento relativo) | **As pernas do Urso se movimentam enquanto ele anda** |
 
