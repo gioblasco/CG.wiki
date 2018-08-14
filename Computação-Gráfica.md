@@ -40,13 +40,13 @@ O jogo foi desenvolvido inteiramente através da biblioteca THREE.js e teve como
 | Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel |
 | Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel e Paredes |
 | Dois movimentos distintos | Diversos movimentos manuais feitos através do teclado |
-| Uma curva de bézier | **Movimento da abelha é uma Curva de Bézier Cúbica com a alteração da variável t através de um timestamp** |
+| Uma curva de bézier |  |
 | Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel |
 | Textura em algum objeto simples | Paredes e Bola |
-| Shader próprio com cálculo de iluminação phong (em shader próprio) | A iluminação de Phong está aplicada às texturas dos objetos simples |
+| Shader próprio com cálculo de iluminação phong (em shader próprio) | A iluminação de Phong está aplicada às texturas dos objetos simples como a bola, por exemplo |
 | Duas posições distintas de câmeras | Primeira e terceira pessoas que podem ser alternadas através da tecla F |
 | Alguma interação do usuário (teclado ou mouse) | Interações feitas por teclado para se movimentar e para iniciar o jogo |
-| Um objeto articulado (uso movimento relativo) | **As pernas do Urso se movimentam enquanto ele anda** |
+| Um objeto articulado (uso movimento relativo) | As pernas e a cabeça da galinha do início do jogo se movimentam |
 
 ### Funcionalidades Extras
 * Detecção de colisão: Paredes e objetos. Foi feito um tratamento de forma com que as paredes do labirinto não fossem atravessáveis e além disso, quando há uma intersecção do Pooh com os demais objetos, eles são removidos de cena.
