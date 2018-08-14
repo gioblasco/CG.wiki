@@ -39,10 +39,14 @@ O jogo foi desenvolvido inteiramente através da biblioteca THREE.js, com auxíl
 
 ### Manual do jogo
 Para dar início ao jogo, aperte a tecla de Espaço.
+
 Você precisa encontrar os quatro objetos listados: Bola, Leitão, Tigrão e Pote de Mel.
 É necessário que você passe por cima deles para pegá-los.
+
 Para andar utilize as teclas de setas ou A, W, S e D.
+
 Para trocar de câmera utilize a tecla F.
+
 Assim que o jogo acabar, você pode reiniciá-lo a partir do recarregamento da página (tecla F5).
 
 ### Atendimento de requisitos
