@@ -37,11 +37,11 @@ O jogo foi desenvolvido inteiramente através da biblioteca THREE.js e teve como
 ### Atendimento de requisitos
 | Requisito mínimo | Feito |
 | :--- | :--- |
-| Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel |
-| Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel e Paredes |
+| Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel e Galinha |
+| Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel, Galinha e Paredes |
 | Dois movimentos distintos | Diversos movimentos manuais feitos através do teclado |
 | Uma curva de bézier |  |
-| Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel |
+| Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel e Galinha |
 | Textura em algum objeto simples | Paredes e Bola |
 | Shader próprio com cálculo de iluminação phong (em shader próprio) | A iluminação de Phong está aplicada às texturas dos objetos simples como a bola, por exemplo |
 | Duas posições distintas de câmeras | Primeira e terceira pessoas que podem ser alternadas através da tecla F |
