@@ -31,8 +31,19 @@ O resultado do código-fonte da Atividade 3 pode ser visualizado aqui: [https://
 ### Tema, objetivos e funcionalidades
 O tema escolhido para o nosso projeto foi um labirinto onde o personagem principal é o Ursinho Pooh. O objetivo do jogo é encontrar os elementos perdidos por Pooh no labirinto para que assim, o jogo possa terminar. Os elementos são: o Leitão, o Tigrão, uma bola e um pote de mel. É necessário encostar nos objetos para que eles possam ser "encontrados". 
 ### Desenvolvimento
-O jogo foi desenvolvido inteiramente através da biblioteca THREE.js e teve como principais dificuldades:
+O jogo foi desenvolvido inteiramente através da biblioteca THREE.js, com auxílio de algumas funções de carregamento como o OBJLoader.js e FBXLoader.js e teve como principais dificuldades:
+* A detecção de colisões com o Raycaster
+* Articular um objeto
+* Iluminação de Phong em shader próprio
+* Encontrar um objeto para aplicarmos a curva de Bézier
+
 ### Manual do jogo
+Para dar início ao jogo, aperte a tecla de Espaço.
+Você precisa encontrar os quatro objetos listados: Bola, Leitão, Tigrão e Pote de Mel.
+É necessário que você passe por cima deles para pegá-los.
+Para andar utilize as teclas de setas ou A, W, S e D.
+Para trocar de câmera utilize a tecla F.
+Assim que o jogo acabar, você pode reiniciá-lo a partir do recarregamento da página (tecla F5).
 
 ### Atendimento de requisitos
 | Requisito mínimo | Feito |
