@@ -55,7 +55,7 @@ Assim que o jogo acabar, você pode reiniciá-lo a partir do recarregamento da p
 | Dois objetos carregados de arquivos | Pooh, Leitão, Tigrão, Pote de Mel e Galinha |
 | Cinco objetos no total | Pooh, Leitão, Tigrão, Bola, Pote de Mel, Galinha e Paredes |
 | Dois movimentos distintos | Diversos movimentos manuais feitos através do teclado |
-| Uma curva de bézier |  |
+| Uma curva de bézier | Movimento aplicado na Galinha |
 | Textura em algum modelo obj | Pooh, Leitão, Tigrão, Pote de Mel e Galinha |
 | Textura em algum objeto simples | Paredes e Bola |
 | Shader próprio com cálculo de iluminação phong (em shader próprio) | A iluminação de Phong está aplicada às texturas dos objetos simples como a bola, por exemplo |
