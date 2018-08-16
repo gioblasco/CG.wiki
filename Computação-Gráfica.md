@@ -68,5 +68,5 @@ Assim que o jogo acabar, você pode reiniciá-lo a partir do recarregamento da p
 * Possível implementação futura: O jogo foi implementado para apenas uma fase, porém, poderia apresentar fases com labirintos mais complexos e mais objetos em cena para o personagem encontrar. Além disso, seria interessante um timing para cada rodada.
 
 
-O resultado do código-fonte do Projeto Final pode ser visualizado aqui: [https://gioblasco.github.io/CG/Projeto_Final/](https://gioblasco.github.io/CG/Projeto_Final/).
+O resultado do código-fonte do Projeto Final pode ser visualizado aqui: [https://gioblasco.github.io/CG/Projeto_Final/](https://gioblasco.github.io/CG/Projeto_Final/). Se optar por clonar o projeto, abra o arquivo index.html da pasta Projeto_Final com o navegador Mozilla Firefox.
 
